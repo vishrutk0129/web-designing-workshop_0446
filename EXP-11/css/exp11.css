@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #1f2937;
+}
+
+/* Mobile-first navbar */
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 4%;
+    background: #1f2937;
+}
+
+.navbar a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 0.6rem;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Keep the checkbox keyboard accessible */
+.menu-toggle {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
+.menu-button {
+    color: white;
+    font-size: 1.7rem;
+    cursor: pointer;
+    padding: 0.25rem 0.6rem;
+}
+
+.menu-toggle:focus-visible + .menu-button {
+    outline: 2px solid white;
+}
+
+.nav-content {
+    display: none;
+    width: 100%;
+}
+
+.menu-toggle:checked ~ .nav-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-top: 1rem;
+}
+
+.menu,
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.actions a {
+    background: #2563eb;
+    border-radius: 0.4rem;
+}
+
+.navbar a:hover,
+.navbar a:focus-visible {
+    background: #374151;
+}
+
+.content {
+    width: 92%;
+    max-width: 70rem;
+    margin: 2rem auto;
+}
+
+.content section {
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background: white;
+    border-radius: 0.5rem;
+}
+
+/* Show the complete menu on tablets and desktops */
+@media (min-width: 768px) {
+    .menu-toggle,
+    .menu-button {
+        display: none;
+    }
+
+    .nav-content,
+    .menu-toggle:checked ~ .nav-content {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        flex: 1;
+        width: auto;
+        padding: 0 0 0 1rem;
+    }
+
+    .menu,
+    .actions {
+        flex-direction: row;
+        align-items: center;
+    }
+}
