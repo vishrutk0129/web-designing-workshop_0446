@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechStore | Product Details</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef2f5;
+      margin: 0;
+      padding: 25px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      border: 1px solid #b0b8c1;
+      border-radius: 6px;
+      padding: 15px;
+    }
+
+    header {
+      background-color: #364152;
+      color: #ffffff;
+      padding: 14px 20px;
+      border-radius: 3px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+
+  
+    nav {
+      background-color: #4b5563;
+      padding: 10px 20px;
+      margin-top: 6px;
+      border-radius: 3px;
+    }
+
+    nav a {
+      color: #e5e7eb;
+      text-decoration: none;
+      margin-right: 18px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+   
+    .product-section {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      margin-top: 16px;
+      padding: 25px;
+      background-color: #f8fafc;
+      border: 1px solid #d1d5db;
+      border-radius: 4px;
+    }
+
+    .product-image {
+      flex: 1;
+      text-align: center;
+    }
+
+    .product-image img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 4px;
+    }
+
+    .product-details {
+      flex: 1;
+    }
+
+    .product-details h2 {
+      margin: 0 0 6px 0;
+      color: #1f2937;
+      font-size: 24px;
+    }
+
+    .tagline {
+      margin: 0 0 18px 0;
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    .product-details h3 {
+      margin: 0 0 8px 0;
+      color: #1f2937;
+      font-size: 16px;
+    }
+
+    .product-details ul {
+      margin: 0 0 22px 0;
+      padding-left: 18px;
+      color: #374151;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    
+    .price-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .price {
+      font-size: 22px;
+      font-weight: bold;
+      color: #1f2937;
+      margin-right: 6px;
+    }
+
+    button {
+      padding: 8px 16px;
+      border: none;
+      border-radius: 4px;
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .btn-buy {
+      background-color: #3b6998;
+    }
+
+    .btn-cart {
+      background-color: #a9764a;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>TechStore | Product Details</h1>
+    </header>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">Offers</a>
+      <a href="#">Support</a>
+    </nav>
+
+    <div class="product-section">
+      <div class="product-image">
+        <img src="laptop.jpg" alt="UltraBook Pro 14 Laptop">
+      </div>
+
+      <!-- Right Column: Product Information -->
+      <div class="product-details">
+        <h2>UltraBook Pro 14</h2>
+        <p class="tagline">Lightweight performance laptop</p>
+
+        <h3>Specifications</h3>
+        <ul>
+          <li>Intel Core i7, 16GB RAM</li>
+          <li>14-inch Full HD display</li>
+          <li>Long battery life</li>
+          <li>1 year manufacturer warranty</li>
+        </ul>
+
+        <div class="price-row">
+          <span class="price">₹84,900</span>
+          <button class="btn-buy">Buy Now</button>
+          <button class="btn-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
